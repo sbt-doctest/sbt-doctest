@@ -10,7 +10,7 @@ val sbt2 = {
   p.load(new java.io.FileInputStream("project/build.properties"))
   p.getProperty("sbt.version").trim
 }
-def sbt1 = "1.13.1"
+def sbt1 = "1.13.2"
 
 val commonSettings = Def.settings(
   releaseProcess := Seq[ReleaseStep](
